@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gold frame -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M31,19 L77,19 Q82,19 82,24 L82,84 Q82,89 77,89 L31,89 Q26,89 26,84 L26,24 Q26,19 31,19 Z" />
+    <!-- Ivory domino tile -->
+    <path
+        android:fillColor="#F7F2E4"
+        android:pathData="M33,22 L75,22 Q78,22 78,25 L78,83 Q78,86 75,86 L33,86 Q30,86 30,83 L30,25 Q30,22 33,22 Z" />
+    <!-- Divider line -->
+    <path
+        android:strokeColor="#1B5E45"
+        android:strokeWidth="3"
+        android:pathData="M34,54 L74,54" />
+    <!-- Top pips (3) -->
+    <circle android:cx="42" cy="31" r="3.5" android:fillColor="#0F3D2E" />
+    <circle android:cx="54" cy="38" r="3.5" android:fillColor="#0F3D2E" />
+    <circle android:cx="66" cy="45" r="3.5" android:fillColor="#0F3D2E" />
+    <!-- Bottom pips (6) -->
+    <circle android:cx="43" cy="64" r="3.2" android:fillColor="#0F3D2E" />
+    <circle android:cx="65" cy="64" r="3.2" android:fillColor="#0F3D2E" />
+    <circle android:cx="43" cy="71" r="3.2" android:fillColor="#0F3D2E" />
+    <circle android:cx="65" cy="71" r="3.2" android:fillColor="#0F3D2E" />
+    <circle android:cx="43" cy="78" r="3.2" android:fillColor="#0F3D2E" />
+    <circle android:cx="65" cy="78" r="3.2" android:fillColor="#0F3D2E" />
+</vector>
